@@ -1,0 +1,25 @@
+/* Design 3: το σκούρο design με φωτεινές ενότητες και το κίτρινο του λογοτύπου.
+   Φορτώνεται μετά το ../style.css */
+:root { --gold: #ffd64f; --gold-dark: #f0c232; --amber: #8a5f14; --paper: #fff3cc; --line: #e2d9c6; }
+
+/* Hero: ίδια φωτογραφία, πιο ανοιχτή */
+.hero__img { filter: grayscale(1) brightness(1.25); }
+.hero::after { background: linear-gradient(90deg, rgba(0,0,0,.72) 0%, rgba(0,0,0,.42) 45%, rgba(0,0,0,.05) 80%); }
+
+/* Φωτεινές ενότητες */
+#about, #faq { background: #fff; color: var(--ink); }
+#about .about__text { color: #46403a; }
+#about .tiles figcaption { color: var(--ink); }
+#faq .faq__list details, #faq .faq__list details:first-child { border-color: var(--line); }
+#faq .faq__list summary { color: var(--ink); }
+#faq .faq__list summary::after, #faq .faq__list summary:hover { color: var(--amber); }
+#faq .faq__list details p { color: #554e47; }
+
+/* Η επένδυση μένει σκούρα, για αντίθεση */
+.section--alt { background: #1b1816; border: 0; }
+
+.booking { border-color: transparent; }
+.booking__intro p { color: #4d463d; }
+.day--few::after, .dot--few { background: #d99a12; }
+.summary { border-left-color: var(--gold); }
+@media (max-width: 760px) { .hero::after { background: linear-gradient(180deg, rgba(0,0,0,.25), rgba(0,0,0,.72)); } }
